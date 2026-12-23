@@ -24,6 +24,74 @@
     Finnally Completed 🎉🔥</h2>
     <h2>With Your Help, We Hope we will be able to organize this picnic even better next year compared to this year...🙏🏻</h2>
 
+    /* Picnic Memories Banner Styles */
+.memories-banner {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    color: #ffffff;
+    padding: 20px 24px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin: 24px 0;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.memories-text h3 {
+    margin: 0 0 6px 0;
+    font-size: 1.2rem;
+    color: #fbbf24; /* Golden highlight */
+}
+
+.memories-text p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #cbd5e1;
+}
+
+.memories-btn {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    color: #0f172a;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    white-space: nowrap;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+}
+
+.memories-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(245, 158, 11, 0.5);
+}
+
+/* Mobile view-er jonno automatic adjust */
+@media (max-width: 600px) {
+    .memories-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 18px 16px;
+    }
+    .memories-btn {
+        width: 100%;
+    }
+}
+<!-- Picnic Memories Banner Section -->
+<div class="memories-banner">
+    <div class="memories-text">
+        <h3>✨ Picnic 2026 - Amader Muhurto</h3>
+        <p>Ei bochorer shera adda, hashi ar sob chobi-video ek jaygay.</p>
+    </div>
+    <!-- Niche YOUR_GOOGLE_DRIVE_LINK_HERE er jaygay tomar Drive link tao boshabe -->
+    <a href="https://drive.google.com/drive/folders/1x_hYrrZMLMgc7F19pl8QveNpg8VyHLHJ" target="_blank" class="memories-btn">
+        📸 Somosto Muhurto Dekho
+    </a>
+</div>
+    
     <table>
         <thead>
             <tr>
